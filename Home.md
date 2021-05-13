@@ -15,6 +15,8 @@ collecting issues ...
   * https://github.com/sympy/sympy/issues/20872 stats module
 * Integrating with $0^{-}$; Laplace transform boundaries in the presence of delta
   * https://github.com/sympy/sympy/issues/10840
+* Delta and Fourier transform
+  * https://github.com/sympy/sympy/issues/2803
 * Masking properties
   * https://github.com/sympy/sympy/issues/17383 in antiderivatives of f()*delta()
   * https://github.com/sympy/sympy/issues/13996 `x*DiracDelta(x)==0`
@@ -22,4 +24,7 @@ collecting issues ...
   * https://github.com/sympy/sympy/issues/19780 or even positive?
 * `DiracDelta.evalf()`?
   * https://github.com/sympy/sympy/issues/17546 should raise an exception
+* Delta as derivative of step, floor, Heavisaide ...
+  * https://github.com/sympy/sympy/issues/9230 floor
+
 
