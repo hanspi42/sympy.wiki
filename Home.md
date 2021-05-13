@@ -13,6 +13,8 @@ collecting issues ...
 * Problems connected to `deltaintegrate`
   * https://github.com/sympy/sympy/issues/21372 Laplace transform
   * https://github.com/sympy/sympy/issues/20872 stats module
+* Integrating with $0^{-}$; Laplace transform boundaries in the presence of delta
+  * https://github.com/sympy/sympy/issues/10840
 * Masking properties
   * https://github.com/sympy/sympy/issues/17383 in antiderivatives of f()*delta()
   * https://github.com/sympy/sympy/issues/13996 `x*DiracDelta(x)==0`
