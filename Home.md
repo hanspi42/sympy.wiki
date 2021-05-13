@@ -29,9 +29,15 @@ under review: https://github.com/sympy/sympy/pull/21452
 * Multidimensional integrals
   * https://github.com/sympy/sympy/issues/6427
 
-### First attempt will be ...
+### First attempt: limit with `dir='-'`
 
-Now that Heaviside is fixed in https://github.com/sympy/sympy/pull/21452, I can change the antiderivative of `DiracDelta` to `Heaviside(,1)` and check how this behaves together with jksuom's `dir='-'` idea from https://github.com/sympy/sympy/issues/10840
+Now that Heaviside is fixed in https://github.com/sympy/sympy/pull/21452, I have checked how this behaves together with jksuom's `dir='-'` idea from https://github.com/sympy/sympy/issues/10840. It works.
 
-`F = limit(integrate(exp(-s*t) * f, (t, u, oo)), u, 0, dir='-')`
-
+```
+from sympy import DiracDelta, symbols, integrate, oo, limit
+t,tau = symbols('t,tau',real=True)
+r = integrate(DiracDelta(t),(t,0,oo))
+s = limit( integrate(DiracDelta(t),(t,tau,oo)), tau, 0, dir='-')
+print(r)
+print(s)
+```
