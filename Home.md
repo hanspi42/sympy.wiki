@@ -15,6 +15,7 @@ collecting issues ...
   * https://github.com/sympy/sympy/issues/20872 stats module
 * Masking properties
   * https://github.com/sympy/sympy/issues/17383 in antiderivatives of f()*delta()
+  * https://github.com/sympy/sympy/issues/13996 `x*DiracDelta(x)==0`
 * Should delta(0) be oo or nan?
   * https://github.com/sympy/sympy/issues/19780 or even positive?
 * `DiracDelta.evalf()`?
