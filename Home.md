@@ -11,4 +11,7 @@ under review: https://github.com/sympy/sympy/pull/21452
 collecting issues ...
 
 * Problems connected to `deltaintegrate`
-  * https://github.com/sympy/sympy/issues/21372 
+  * https://github.com/sympy/sympy/issues/21372 Laplace transform
+  * https://github.com/sympy/sympy/issues/20872 stats module
+* Should delta(0) be oo or nan?
+  * https://github.com/sympy/sympy/issues/19780 or even positive?
