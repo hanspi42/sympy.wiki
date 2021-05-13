@@ -24,7 +24,9 @@ collecting issues ...
   * https://github.com/sympy/sympy/issues/19780 or even positive?
 * `DiracDelta.evalf()`?
   * https://github.com/sympy/sympy/issues/17546 should raise an exception
-* Delta as derivative of step, floor, Heavisaide ...
+* Delta as derivative of step, floor, Heaviside ...
   * https://github.com/sympy/sympy/issues/9230 floor
+* Multidimensional integrals
+  * https://github.com/sympy/sympy/issues/6427
 
 
