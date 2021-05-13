@@ -4,7 +4,7 @@ Welcome to the hanspi42/sympy wiki!
 
 ## Heaviside(0)=1/2
 
-under review
+under review: https://github.com/sympy/sympy/pull/21452
 
 ## Fixing DiracDelta
 
