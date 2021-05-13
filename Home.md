@@ -8,7 +8,7 @@ under review: https://github.com/sympy/sympy/pull/21452
 
 ## Fixing DiracDelta
 
-collecting issues ...
+### collecting issues ...
 
 * Problems connected to `deltaintegrate`
   * https://github.com/sympy/sympy/issues/21372 Laplace transform
@@ -29,4 +29,9 @@ collecting issues ...
 * Multidimensional integrals
   * https://github.com/sympy/sympy/issues/6427
 
+### First attempt will be ...
+
+Now that Heaviside is fixed in https://github.com/sympy/sympy/pull/21452, I can change the antiderivative of `DiracDelta` to `Heaviside(,1)` and check how this behaves together with jksuom's `dir='-'` idea from https://github.com/sympy/sympy/issues/10840
+
+`F = limit(integrate(exp(-s*t) * f, (t, u, oo)), u, 0, dir='-')`
 
