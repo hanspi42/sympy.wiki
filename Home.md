@@ -9,8 +9,6 @@ Welcome to the hanspi42/sympy wiki!
 * Problems connected to `deltaintegrate`
   * https://github.com/sympy/sympy/issues/21372 Laplace transform
   * https://github.com/sympy/sympy/issues/20872 stats module
-* Integrating with $0^{-}$; Laplace transform boundaries in the presence of delta
-  * https://github.com/sympy/sympy/issues/10840
 * Delta and Fourier transform
   * https://github.com/sympy/sympy/issues/2803
 * Masking properties
