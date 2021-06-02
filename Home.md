@@ -28,5 +28,5 @@ Welcome to the hanspi42/sympy wiki!
 ### laplace_transform(DiracDelta(t),t,s) now gives 1 as expected.
 https://github.com/sympy/sympy/pull/21469
 
-### Heaviside(0)=1/2
+### Heaviside(0) now returns 1/2 instead of being undefined.
 https://github.com/sympy/sympy/pull/21452
