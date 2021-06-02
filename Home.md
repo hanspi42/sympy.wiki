@@ -2,9 +2,7 @@ Welcome to the hanspi42/sympy wiki!
 
 # My projects
 
-## Heaviside(0)=1/2
 
-under review: https://github.com/sympy/sympy/pull/21452
 
 ## Fixing DiracDelta
 
@@ -29,15 +27,6 @@ under review: https://github.com/sympy/sympy/pull/21452
 * Multidimensional integrals
   * https://github.com/sympy/sympy/issues/6427
 
-### First attempt: limit with `dir='-'`
+## Heaviside(0)=1/2
 
-Now that Heaviside is fixed in https://github.com/sympy/sympy/pull/21452, I have checked how this behaves together with jksuom's `dir='-'` idea from https://github.com/sympy/sympy/issues/10840. It works.
-
-```
-from sympy import DiracDelta, symbols, integrate, oo, limit
-t,tau = symbols('t,tau',real=True)
-r = integrate(DiracDelta(t),(t,0,oo))
-s = limit( integrate(DiracDelta(t),(t,tau,oo)), tau, 0, dir='-')
-print(r)
-print(s)
-```
+Done. https://github.com/sympy/sympy/pull/21452
