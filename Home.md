@@ -1,8 +1,6 @@
 Welcome to the hanspi42/sympy wiki!
 
-# My projects
-
-
+# My SymPy projects
 
 ## Fixing DiracDelta
 
@@ -28,6 +26,9 @@ Welcome to the hanspi42/sympy wiki!
   * https://github.com/sympy/sympy/issues/6427
 
 ## Done
+
+### laplace_transform(DiracDelta(t),t,s) now gives 1 as expected.
+https://github.com/sympy/sympy/pull/21469
 
 ### Heaviside(0)=1/2
 https://github.com/sympy/sympy/pull/21452
