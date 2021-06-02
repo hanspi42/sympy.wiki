@@ -27,6 +27,7 @@ Welcome to the hanspi42/sympy wiki!
 * Multidimensional integrals
   * https://github.com/sympy/sympy/issues/6427
 
-## Heaviside(0)=1/2
+## Done
 
-Done. https://github.com/sympy/sympy/pull/21452
+### Heaviside(0)=1/2
+https://github.com/sympy/sympy/pull/21452
