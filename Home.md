@@ -5,6 +5,7 @@ Welcome to the hanspi42/sympy wiki!
 ## Inverse Laplace Transform of rational functions
 
 see https://github.com/sympy/sympy/issues/17903
+is almost fixed: https://github.com/sympy/sympy/pull/21566
 
 ## Fixing DiracDelta
 
