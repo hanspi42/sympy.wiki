@@ -2,12 +2,6 @@ Welcome to the hanspi42/sympy wiki!
 
 # My SymPy projects
 
-## Inverse Laplace Transform of rational functions
-
-see https://github.com/sympy/sympy/issues/17903
-
-is almost fixed: https://github.com/sympy/sympy/pull/21566
-
 ## Fixing DiracDelta
 
 ### collecting issues ...
@@ -30,6 +24,9 @@ is almost fixed: https://github.com/sympy/sympy/pull/21566
   * https://github.com/sympy/sympy/issues/6427
 
 ## Done
+
+### inverse_laplace_transform can now transform a wider range of rational functions
+https://github.com/sympy/sympy/pull/21566
 
 ### laplace_transform(DiracDelta(t),t,s) now gives 1 as expected.
 https://github.com/sympy/sympy/pull/21469
