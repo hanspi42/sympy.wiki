@@ -2,6 +2,9 @@ Welcome to the hanspi42/sympy wiki!
 
 # My SymPy projects
 
+## Make Heaviside work with numpy
+https://github.com/sympy/sympy/pull/21573
+
 ## Fixing DiracDelta
 
 ### collecting issues ...
