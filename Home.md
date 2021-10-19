@@ -2,8 +2,7 @@ Welcome to the hanspi42/sympy wiki!
 
 # My SymPy projects
 
-## Make Heaviside work with numpy
-https://github.com/sympy/sympy/pull/21573
+## Make the Laplace Transform rule based.
 
 ## Fixing DiracDelta
 
@@ -27,6 +26,9 @@ https://github.com/sympy/sympy/pull/21573
   * https://github.com/sympy/sympy/issues/6427
 
 ## Done
+
+### made Heaviside work with numpy
+https://github.com/sympy/sympy/pull/21573
 
 ### inverse_laplace_transform can now transform a wider range of rational functions
 https://github.com/sympy/sympy/pull/21566
