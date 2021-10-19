@@ -2,7 +2,9 @@ Welcome to the hanspi42/sympy wiki!
 
 # My SymPy projects
 
-## Make the Laplace Transform rule based.
+## Make the Laplace Transform rule based and treat `Function` objects
+
+https://github.com/sympy/sympy/issues/7219
 
 ## Fixing DiracDelta
 
